@@ -4,12 +4,18 @@ Capa de compatibilidad, wrappers y scripts de lanzamiento para ejecutar **Antigr
 
 > **Nota:** Este repositorio **no incluye** el binario `agy.exe` ni credenciales/tokens de sesión. Debes aportar tu propio `agy.exe` de Windows x64, aplicarle el parche con `src/build_agycli_xp64.py` e iniciar sesión en el equipo destino.
 
+## Vista previa
+
+![Antigravity CLI ejecutándose en Command Prompt de Windows XP x64](assets/preview.png)
+
 ---
 
 ## Estructura del repositorio
 
 ```text
 .
+├── assets/
+│   └── preview.png                # Captura de vista previa de AgyCLI en cmd de Windows XP x64
 ├── dist/                          # Paquete listo para copiar a C:\AgyCLI en Windows XP x64
 │   ├── k32_xp64.dll               # Capa kernel32 para XP x64 + traductor de secuencias VT/ANSI
 │   ├── bcrypt.dll                 # Shim minimalista de BCrypt para XP x64
