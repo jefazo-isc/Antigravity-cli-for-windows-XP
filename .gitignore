@@ -1,0 +1,22 @@
+# Ejecutables de Antigravity CLI (no redistribuir ni subir al repo)
+agy.exe
+agy_xp_ok.exe
+agy.exe.*.old
+
+# Sesiones, credenciales y datos de usuario
+data/
+.gemini/
+*oauth-token*
+code.txt
+code.txt.txt
+url.txt
+
+# Logs y temporales de ejecución
+k32_trace.log
+models.log
+tmp/
+
+# Artefactos de compilación / pruebas locales en Linux
+__pycache__/
+*.py[cod]
+src/test_k32_vt

@@ -1,0 +1,1 @@
+Copiar agy.exe (version compatible con XP) a esta carpeta e iniciar sesion en el equipo destino. Sin credenciales.
